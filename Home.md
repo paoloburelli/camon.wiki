@@ -9,13 +9,13 @@ A shot, in cinematography, describes an uninterrupted series of frames with comm
 In the current version, CamOn supports the following five properties that can be used to describe a shot: minimum visible portion of an actor, size of the actor's projected image within the frame, angle at which the actor should be shot, relative position between two actors in the shot, absolute position of an actor in the shot.
 
 The library comes with a number of pre defined shots: 
-* One actor close-up: this shot instructs the camera to frame the actor's face at the centre of the shot.
-* One actor long shot: this shot instructs the camera to frame the actor's full body the the centre of the shot.
-* One actor follow: this shot instructs the camera to follow the actor from behind.
-* One actor follow 2D: this shot instructs the camera to follow the actor by moving only in two directions. 
-* One actor left side: this shot instructs the camera to follow the actor from his/her left side.
-* One actor right side: this shot instructs the camera to follow the actor from his/her right side.
-* Two actors over the shoulder: this shot instructs the camera to frame an actor's face from the right shoulder of another actor, it can be used, for instance, for dialogues.
-* Two actors lock: this shot instructs the camera to follow the actor from behind while keeping another actor completely visible.
-* Two actors side: this shot instructs the camera to follow two actors while framing them from one side.
-* Two actors top: this shot instructs the camera to follow two actors while framing them from the top.
+* **One actor close-up**: this shot instructs the camera to frame the actor's face at the centre of the shot.
+* **One actor long shot**: this shot instructs the camera to frame the actor's full body the the centre of the shot.
+* **One actor follow**: this shot instructs the camera to follow the actor from behind.
+* **One actor follow 2D**: this shot instructs the camera to follow the actor by moving only in two directions. 
+* **One actor left side**: this shot instructs the camera to follow the actor from his/her left side.
+* **One actor right side**: this shot instructs the camera to follow the actor from his/her right side.
+* **Two actors over the shoulder**: this shot instructs the camera to frame an actor's face from the right shoulder of another actor, it can be used, for instance, for dialogues.
+* **Two actors lock**: this shot instructs the camera to follow the actor from behind while keeping another actor completely visible.
+* **Two actors side**: this shot instructs the camera to follow two actors while framing them from one side.
+* **Two actors top**: this shot instructs the camera to follow two actors while framing them from the top.
