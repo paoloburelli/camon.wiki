@@ -39,4 +39,9 @@ CamOn comes with 6 shapes that can attached to an object to represent it for the
 ## Camera Operator
 <img src="https://raw.githubusercontent.com/wiki/paoloburelli/camon/imgs/camera-operator.png" width="400px" alt="Camera operator configured for a long shot" title="Camera operator configured for a long shot"/>
 
+The camera operator component is the central component connecting shot, actors and the camera. It instructs the camera with a specific shot and set of actors and, at every frame, it controls the camera animation. 
+This component allows control of the camera dynamic behaviour and it ensures that the camera is animated smoothly guaranteeing frame coherence.
+
+The controller calculates the position of the camera using a dynamic optimisation solver based on the idea of artificial potential field. You can read more about this aspect on [Paolo Burelli's publications page](http://www.paoloburelli.com/wordpress/publications).
+
 ## Installation and quick start
