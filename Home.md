@@ -53,4 +53,43 @@ The controller calculates at each frame the best position of the camera using a 
 6. Add a _Camera Operator_ component to the main camera, select the desired shot and the actors you want to include in the shot.
 7. Press play and check the resul.
 
-## Using CamOn from C\#
+## Using CamOn from C-Sharp
+* Create an actor: use _Actor.Create ()_ to create an actor and attach it to an object.
+* Select a shot: use _CameraOperator.OnMainCamera.SelectShot()_ to assign a shot to the camera and decide the type of transition.
+
+This is an example of a Mono Behaviour that creates produces a sequence of 3 shots in a loop.
+
+	using UnityEngine;
+	using System.Collections;
+
+	public class ScriptedCamera : MonoBehaviour {
+
+		public Transform actor;
+		Actor ethan;
+	
+		// Use this for initialization
+		void Start () {
+			//Create an actor attached to a transform
+			//The proxy geometry used is a capsule ofset upwards by (0,0.75f,0) and scaled by (0.5f,0.75f,0.5f) to match the object's geometry
+			//Actors can be created both trhough script or by adding an actor component to a transform
+			ethan = Actor.Create (actor,PrimitiveType.Capsule,new Vector3(0,0.75f,0),new Vector3(0.5f,0.75f,0.5f));
+
+			//Select a closeup shot from the resources with a cut transition (i.e. the cameradirectly jumps to the new shot)
+			CameraOperator.OnMainCamera.SelectShot(Resources.Load<Shot>("OneActor-CloseUp"), CameraOperator.Transition.Cut, ethan);
+		}
+		
+		// Update is called once per frame
+		void Update () {
+			if (Time.frameCount % 400 == 100)
+				//Select a long shot with a smooth transition (i.e. the camera smoothly mooves from its current position to the new one)
+				CameraOperator.OnMainCamera.SelectShot(Resources.Load<Shot>("OneActor-LongShot"), CameraOperator.Transition.Smooth, ethan);
+
+			if (Time.frameCount % 400 == 200)
+				//Select a left side shot with a cut
+				CameraOperator.OnMainCamera.SelectShot(Resources.Load<Shot>("OneActor-LeftSide"), CameraOperator.Transition.Cut, ethan);
+
+			if (Time.frameCount % 400 == 300)
+				//Finish with a smooth transition to a close-up
+				CameraOperator.OnMainCamera.SelectShot(Resources.Load<Shot>("OneActor-CloseUp"), CameraOperator.Transition.Smooth, ethan);
+		}
+	}
