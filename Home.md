@@ -1,7 +1,7 @@
 CamOn splits the camera control process into three sub-tasks: shot definition and planning, camera composition and camera animation. 
 Shot definition and planning can be described as the task of defining a sequence of shots to visualise one or more events in a virtual environment. Virtual camera composition is the process of translating these shots into an actual camera placement, while camera animation is the process of animating the camera during the shots and ensuring smoothness between them. 
 
-CamOn allows the designer/developer to simply control these three subtask trough three components: shot, actor and camera operator.
+CamOn allows the designer/developer to simply control these three subtask trough three components: [shot], [actor] and [camera operator].
 A shot is an environment independent definition of the desired camera behaviour in terms of how the generated shot should look like. The actor holds a camera specific definition of the objects that is targeted in a shot. The camera operator is the component that takes the shot description and a list of actors and animates the camera ensuring a smooth motion.
 
 ## Shot
