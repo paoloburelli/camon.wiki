@@ -40,8 +40,17 @@ CamOn comes with 6 shapes that can attached to an object to represent it for the
 <img src="https://raw.githubusercontent.com/wiki/paoloburelli/camon/imgs/camera-operator.png" width="400px" alt="Camera operator configured for a long shot" title="Camera operator configured for a long shot"/>
 
 The camera operator component is the central component connecting shot, actors and the camera. It instructs the camera with a specific shot and set of actors and, at every frame, it controls the camera animation. 
-This component allows control of the camera dynamic behaviour and it ensures that the camera is animated smoothly guaranteeing frame coherence. The UI includes the possibility to control the reactivity an the speed of the camera, and it gives some feedback about the quality of the current camera position in relation to the currently selected shot.
+This component allows control of the camera dynamic behavi_our and it ensures that the camera is animated smoothly guaranteeing frame coherence. The UI includes the possibility to control the reactivity an the speed of the camera, and it gives some feedback about the quality of the current camera position in relation to the currently selected shot.
 
 The controller calculates at each frame the best position of the camera using a dynamic optimisation solver based on the idea of artificial potential field. You can read more about this aspect on [Paolo Burelli's publications page](http://www.paoloburelli.com/wordpress/publications).
 
 ## Installation and quick start
+1. Download the latest release of CamOn.
+2. Open your project in Unity and select _Assets -> Import Package -> Custom Package..._
+3. Select the CamOn unity package and import everything.
+4. Select the objects you want the camera to visualise on the screen and add for each of them an _Actor_ component.
+5. Change the _Actor_ component parameters to make the Actor shape match the desired object.
+6. Add a _Camera Operator_ component to the main camera, select the desired shot and the actors you want to include in the shot.
+7. Press play and check the resul.
+
+## Using CamOn from C#
