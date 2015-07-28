@@ -30,9 +30,9 @@ Likewise, the object might be affected by transformations that should not be con
 
 Moreover, contrarily to a bounding box or a bounding sphere, the actor’s representation is independent from the original geometry and can be adapted to the target object’s shape without affecting the internal mechanisms of the game engine – e.g physics. For instance, the representation of a butterfly might not include the wings and, in the same way, the representation of a headless man might include the non-existing head.
 
-CamOn comes with 6 shapes that can attached to an object to represent it for the camera: sphere, capsule, cylinder, cube plane and quad. Each shape can be starched and translated to match the desired object's shape and area.
+![Actor editor](https://raw.githubusercontent.com/wiki/paoloburelli/camon/imgs/actor-editor.png)
 
-![Actor editor](imgs/actor-editor.png)
+CamOn comes with 6 shapes that can attached to an object to represent it for the camera: sphere, capsule, cylinder, cube plane and quad. Each shape can be starched and translated to match the desired object's shape and area.
 
 ## Camera Operator
 
