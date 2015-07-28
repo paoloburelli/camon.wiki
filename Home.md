@@ -53,4 +53,4 @@ The controller calculates at each frame the best position of the camera using a 
 6. Add a _Camera Operator_ component to the main camera, select the desired shot and the actors you want to include in the shot.
 7. Press play and check the resul.
 
-## Using CamOn from C#
+## Using CamOn from C\#
