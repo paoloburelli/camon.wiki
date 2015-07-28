@@ -19,3 +19,7 @@ The library comes with a number of pre defined shots:
 * **Two actors lock**: this shot instructs the camera to follow the actor from behind while keeping another actor completely visible.
 * **Two actors side**: this shot instructs the camera to follow two actors while framing them from one side.
 * **Two actors top**: this shot instructs the camera to follow two actors while framing them from the top.
+
+## Actor
+
+## Camera Operator
