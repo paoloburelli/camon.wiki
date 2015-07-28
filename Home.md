@@ -23,6 +23,14 @@ The library comes with a number of pre defined shots:
 * **Two actors top**: this shot instructs the camera to follow two actors while framing them from the top.
 
 ## Actor
+An actor is a component representing an object in a shot, its purpose is to give a standard representation of different types of objects that can be used throughout the camera control flow to animate the camera. An actor represents the connected object with a proxy geometry that can be adapted to the object’s shape and size. 
+
+CamOn uses the actor component for different reasons; for instance, the virtual objects might contain animations that should not be taken into consideration by the camera; for instance, a 3D model oscillating during a walking cycle should not, in most cases, transmit its oscillation to the camera. 
+Likewise, the object might be affected by transformations that should not be considered by the camera, such as the rotation of a rolling ball. 
+
+Moreover, contrarily to a bounding box or a bounding sphere, the actor’s representation is independent from the original geometry and can be adapted to the target object’s shape without affecting the internal mechanisms of the game engine – e.g physics. For instance, the representation of a butterfly might not include the wings and, in the same way, the representation of a headless man might include the non-existing head.
+
+CamOn comes with 6 shapes that can attached to an object to represent it for the camera: sphere, capsule, cylinder, cube plane and quad. Each shape can be starched and translated to match the desired object's shape and area.
 
 ## Camera Operator
 
