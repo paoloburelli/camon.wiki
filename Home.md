@@ -32,6 +32,8 @@ Moreover, contrarily to a bounding box or a bounding sphere, the actor’s repre
 
 CamOn comes with 6 shapes that can attached to an object to represent it for the camera: sphere, capsule, cylinder, cube plane and quad. Each shape can be starched and translated to match the desired object's shape and area.
 
+![Actor editor](imgs/actor-editor.png)
+
 ## Camera Operator
 
 ## Installation and quick start
